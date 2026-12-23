@@ -14,6 +14,7 @@ Tested on a Samsung GT-N8000 (Galaxy Note 10.1, 2012) running LineageOS
 - Notes, folders, text, images, PDFs
 - Handwriting drawn on the GPU: all pens, highlighter, eraser (no software rendering)
 - S Pen tools, pressure and pen-only mode, using the standard Android stylus events
+- S Pen Quick tools: hover the pen over a note and press the Pen button
 - Voice recording
 - Samsung account sign-in (Samsung's own page, inside Notes) and Samsung Cloud sync,
   including auto sync. No Samsung Account app needed.
@@ -31,6 +32,7 @@ devices (the tablet syncs when Notes opens, after edits, or on *Sync now*).
 | `040_spen_feature` | Reports the stylus digitizer as an S Pen |
 | `050_voice_recorder` | Fixes the non-Samsung recorder path, which recursed until it crashed |
 | `060_web_signin` | Finishes Notes' built-in web sign-in and serves its tokens in-process (`javasrc/`) |
+| `070_spen_quick_tools` | Turns on S Pen Quick tools (hover + Pen button), hidden behind a One UI version check |
 
 Patches find code by log strings, method signatures and class shapes, never by line
 numbers or obfuscated names, so they are meant to keep applying to newer Notes
