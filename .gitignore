@@ -1,0 +1,15 @@
+# downloaded tools (setup.sh)
+.deps/
+# your signing key and its password: never commit
+keys/
+# Samsung's APK and everything made from it: not ours to share
+orig/
+work/
+out/
+*.apk
+*.apks
+*.xapk
+*.idsig
+# build output
+glshim/out/
+__pycache__/
