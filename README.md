@@ -91,7 +91,10 @@ Put the new APK in `orig/` and run the same two commands. If a patch reports
   `SNOTES_BUILD_TOOLS`, `SNOTES_ANDROID_JAR`, `SNOTES_D8_JAR`, `SNOTES_APKTOOL`,
   or `SNOTES_CLANG` + `SNOTES_SYSROOT` + `SNOTES_BUILTINS` for the shim.
 
-## Legal
+## Licence and legal
+
+The code in this repository is released under the [MIT licence](LICENSE). It covers
+only this project's own files, not Samsung Notes.
 
 Not affiliated with or endorsed by Samsung. Samsung, Galaxy and Samsung Notes are
 trademarks of Samsung Electronics. This project distributes only its own patch
